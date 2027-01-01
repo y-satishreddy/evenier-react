@@ -1,0 +1,7 @@
+/* Example WOW base styles (if not already present in your CSS) */
+.wow {
+  visibility: hidden;
+}
+.wow.animated {
+  visibility: visible;
+}

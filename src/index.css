@@ -1,0 +1,32 @@
+body,
+html {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  overflow-x: hidden;
+  font-family: "gilroy", sans-serif !important;
+}
+.main-navbar {
+  font-family: "Jost", sans-serif !important;
+}
+.enquiry-btn {
+  font-family: "Jost", sans-serif !important;
+}
+.contact-card {
+  height: 500px !important;
+  width: 300px !important;
+}
+.black-color {
+  color: #212529;
+}
+.black-color-two {
+  color: #848892;
+}
+.black-color-two:hover {
+  color: rgba(148, 39, 128, 1) !important;
+}
+.ig-logo-size {
+  height: 15px !important;
+  width: 15px !important;
+  margin-bottom: 5px;
+}
